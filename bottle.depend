@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1780885173 source:c:\users\hp\desktop\assignment 01 cs\bottle\main.c
+	<stdio.h>
+	<stdlib.h>
+
